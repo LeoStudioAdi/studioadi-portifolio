@@ -12,7 +12,7 @@ dados:
   - valor: Arquitetura de experiência · Airbnb
     label: Tipo
   - label: Área
-    valor: 75 m²
+    valor: 40 m²
   - label: Localização
     valor: Redenção da Serra · São Paulo
   - label: Ano
