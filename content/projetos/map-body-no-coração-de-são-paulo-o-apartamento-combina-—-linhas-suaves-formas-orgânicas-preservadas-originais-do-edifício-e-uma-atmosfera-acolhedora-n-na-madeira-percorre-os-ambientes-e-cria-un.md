@@ -21,7 +21,7 @@ dados:
     valor: Projeto
 galeria:
   - formato: g-third
-    imagem: img/uploads/dsc05025.jpg
+    imagem: img/uploads/img_6773.jpeg
     alt: " "
   - formato: g-wide
     imagem: img/uploads/dsc04986.jpg
@@ -30,7 +30,7 @@ galeria:
     imagem: img/uploads/dsc04995.jpg
     alt: " "
   - formato: g-half
-    imagem: img/uploads/img_6773.jpeg
+    imagem: img/uploads/dsc05025.jpg
     alt: " "
 ---
 Localizado no centro de São Paulo, o apartamento Pindorama une história e contemporaneidade, em um diálogo entre elementos originais e novas soluções arquitetônicas.
