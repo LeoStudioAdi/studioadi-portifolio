@@ -6,7 +6,7 @@ paleta: paleta-neblina
 local: SÃO PAULO
 hero_imagem: img/uploads/dsc05036.jpg
 hero_alt: " "
-hero_legenda: — Cozinha interada a sala de estar
+hero_legenda: Cozinha integrada à sala de estar
 linha_destaque: false
 dados:
   - label: TIPO
@@ -24,17 +24,17 @@ galeria:
     imagem: img/uploads/dsc05025.jpg
     alt: " "
   - formato: g-wide
-    imagem: img/uploads/dsc05035.jpg
+    imagem: img/uploads/dsc04986.jpg
     alt: " "
   - formato: g-wide
     imagem: img/uploads/dsc04995.jpg
     alt: " "
   - formato: g-third
-    imagem: img/uploads/dsc04975.jpg
+    imagem: img/uploads/img_6773.jpeg
     alt: " "
 ---
-No coração de São Paulo, o apartamento combina — linhas suaves, formas orgânicas preservadas, originais do edifício e uma atmosfera acolhedora.
+Localizado no centro de São Paulo, o apartamento Pindorama une história e contemporaneidade, em um diálogo entre elementos originais e novas soluções arquitetônicas.
 
-A madeira percorre os ambientes e cria unidade, enquanto os tons neutros ampliam a sensação de leveza e personalidade à composição.
+O piso de madeira e a marcenaria contrastam com o mármore verde guatemala. Elementos cuidadosamente integrados que conferem equilíbrio, autenticidade e personalidade aos ambientes.
 
-O resultado é uma— *arquitetura serena, elegante e confortável.*
+História e arquitetura — em um só lugar.
