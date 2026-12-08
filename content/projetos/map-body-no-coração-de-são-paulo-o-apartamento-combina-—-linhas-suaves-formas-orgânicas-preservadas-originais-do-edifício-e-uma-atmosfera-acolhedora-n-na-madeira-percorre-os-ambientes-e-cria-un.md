@@ -26,10 +26,10 @@ galeria:
   - formato: g-wide
     imagem: img/uploads/dsc04986.jpg
     alt: " "
-  - formato: g-wide
+  - formato: g-half
     imagem: img/uploads/dsc04995.jpg
     alt: " "
-  - formato: g-third
+  - formato: g-half
     imagem: img/uploads/img_6773.jpeg
     alt: " "
 ---
