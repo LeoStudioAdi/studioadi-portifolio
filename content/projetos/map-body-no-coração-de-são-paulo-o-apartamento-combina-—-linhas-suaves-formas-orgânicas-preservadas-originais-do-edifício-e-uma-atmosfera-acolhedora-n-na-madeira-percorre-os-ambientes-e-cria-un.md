@@ -37,4 +37,4 @@ Localizado no centro de São Paulo, o apartamento Pindorama une história e cont
 
 O piso de madeira e a marcenaria contrastam com o mármore verde guatemala. Elementos cuidadosamente integrados que conferem equilíbrio, autenticidade e personalidade aos ambientes.
 
-História e arquitetura — em um só lugar.
+**História e arquitetura** —em um só lugar.
